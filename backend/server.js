@@ -18,7 +18,7 @@ app.use(express.json())
 app.use(cors({
     origin: [
         "http://localhost:5173",
-        "https://my-todo-list-backend-five.vercel.app"
+        "https://my-todo-list-rho-five.vercel.app"
     ]
 }))
 
